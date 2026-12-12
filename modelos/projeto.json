@@ -1,0 +1,14 @@
+{
+  "titulo": "",
+  "formato": "9:16",
+  "resolucao": "480p",
+  "estilo_visual": "High-end stylized 3D animated film look, Pixar-like character design, soft global illumination, subsurface skin, rich but natural colors, shallow depth of field, consistent character model",
+  "modelos": {
+    "imagem": "gpt_image_2_6",
+    "video": "wan3_0"
+  },
+  "respiro_entre_cenas": 0.1,
+  "personagens": {},
+  "cenarios": {},
+  "cenas": []
+}
